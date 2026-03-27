@@ -1,0 +1,109 @@
+:root {
+  box-sizing: border-box;
+  --color-primary: hsl(185, 75%, 39%);
+  --color-text: hsl(229, 23%, 23%);
+  --font-size-base: 18px;
+  --font-family-base: "Kumbh Sans", sans-serif;
+  --font-weight-base: 400;
+}
+*,
+::before,
+::after {
+  box-sizing: inherit;
+  padding: 0;
+  margin: 0;
+}
+body {
+  /* background-color: #709b90; */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-base);
+  min-height: 100vh;
+  background-color: var(--color-primary);
+}
+
+.card {
+  width: 350px;
+  /* height: 450px; */
+  border-radius: 16px;
+  /* background-color: #709b90; */
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  background-color: white
+}
+
+.card__banner {
+  width: 100%;
+  height: 140px;
+  background-image: url("images/bg-pattern-card.svg");
+  background-size: cover;
+  background-position: center;
+  /* border-radius: 16px 16px 0 0; */
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.card__avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: -48px auto 8px auto;
+  border: 4px solid #ffffff;
+}
+
+.card__content > h3,
+.card__footer h3 {
+  font-family: var(--font-family-base);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: hsl(229, 23%, 23%);
+}
+
+.card__content p,
+h3 span,
+.card__footer p {
+  font-family: var(--font-family-base);
+  font-size: 1rem;
+  font-weight: 400;
+  color: hsl(227, 10%, 46%);
+}
+
+.card__content h3 span {
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+.card__content p {
+ margin-bottom: 16px;
+}
+.card__horizontal__line {
+  width: 100%;
+  border-top: 1px solid hsl(225, 10%, 92%);
+  margin-bottom: 0;
+}
+.card___footer__contents{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card__footer {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 32px;
+  margin: 24px 0;
+  /* border-top: 1px solid hsl(227, 10%, 46%); */
+}
+
+@media (min-width: 768px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
